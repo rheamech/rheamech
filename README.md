@@ -5,7 +5,7 @@
 
 I'm a graduate with a Bachelor's degree in English Literature, currently transitioning into the field of Data Analytics.
 
-I'm passionate about exploring data, solving business problems, and turning information into meaningful insights. I'm   actively developing my technical skills through self-learning and hands-on projects.
+I'm passionate about exploring data, solving business problems, and turning information into meaningful insights. I'm strengthening my technical skills through self-learning and hands-on projects.
 
 ### 🎓 Education
 - Bachelor's Degree in English Literature
